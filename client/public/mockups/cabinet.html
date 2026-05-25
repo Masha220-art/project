@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=390, initial-scale=1" />
+  <title>Личный кабинет — Конференции.РФ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; max-width: 390px; margin: 0 auto; background: #f8fafc; min-height: 844px; }
+    header { background: #fff; padding: 14px 16px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; }
+    main { padding: 16px; }
+    .slider { height: 180px; background: linear-gradient(135deg,#0d9488,#134e4a); border-radius: 16px; position: relative; overflow: hidden; }
+    .slider img { width: 100%; height: 100%; object-fit: cover; }
+    .dots { position: absolute; bottom: 10px; left: 0; right: 0; text-align: center; }
+    .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.5); margin: 0 3px; }
+    .dot.active { background: #fff; width: 20px; border-radius: 4px; }
+    .card { background: #fff; border-radius: 16px; padding: 16px; margin-top: 12px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .app { border-bottom: 1px solid #f1f5f9; padding: 12px 0; }
+    .badge { display: inline-block; font-size: 11px; padding: 4px 8px; border-radius: 20px; background: #fef3c7; color: #92400e; }
+    .btn { display: block; text-align: center; padding: 12px; background: #0d9488; color: #fff; border-radius: 12px; text-decoration: none; margin-top: 12px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header><strong>🏛️ Конференции.РФ</strong><span style="font-size:12px">Выйти</span></header>
+  <main>
+    <h2 style="font-size:20px;margin-bottom:4px">Личный кабинет</h2>
+    <p style="font-size:13px;color:#64748b;margin-bottom:12px">Иванов И.И.</p>
+    <div class="slider">
+      <div style="color:#fff;text-align:center;padding-top:70px;font-weight:700">Аудитории · Коворкинг · Кинозал</div>
+      <div class="dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+    </div>
+    <div class="card">
+      <div class="app"><strong>Заявка #1</strong> <span class="badge">Мероприятие назначено</span><p style="font-size:13px;margin-top:6px">Аудитория · 15.06.2026</p><a href="#" style="color:#0d9488;font-size:13px">Оставить отзыв</a></div>
+      <div class="app"><strong>Заявка #2</strong> <span class="badge" style="background:#dbeafe;color:#1e40af">Новая</span><p style="font-size:13px;margin-top:6px">Кинозал · 20.07.2026</p></div>
+    </div>
+    <a class="btn" href="application.html">Оформить заявку</a>
+  </main>
+</body>
+</html>

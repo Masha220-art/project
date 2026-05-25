@@ -1,0 +1,33 @@
+{
+  "name": "exam-ui-kit",
+  "version": "1.0.0",
+  "description": "er1ka-ui",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently -k \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "init-db": "cd server && node init-db.js",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "prepare-npm": "node scripts/prepare-npm.js",
+    "publish-npm": "npm run prepare-npm && cd npm-package && npm publish --access public"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "express",
+    "sequelize",
+    "postgresql",
+    "tailwind"
+  ],
+  "author": "Senior Full-Stack Developer",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

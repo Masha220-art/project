@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=390, initial-scale=1" />
+  <title>Регистрация — Конференции.РФ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; max-width: 390px; margin: 0 auto; background: linear-gradient(160deg, #0f766e, #134e4a); min-height: 844px; padding: 24px 16px; color: #fff; }
+    .logo { text-align: center; font-size: 48px; margin-top: 40px; }
+    h1 { text-align: center; font-size: 22px; margin: 16px 0 8px; }
+    p.sub { text-align: center; font-size: 13px; color: #99f6e4; margin-bottom: 24px; }
+    .card { background: #fff; color: #1e293b; border-radius: 16px; padding: 20px; box-shadow: 0 8px 32px rgba(0,0,0,.15); }
+    label { display: block; font-size: 13px; font-weight: 600; margin: 12px 0 4px; }
+    input { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 12px; font-size: 15px; }
+    .err { color: #dc2626; font-size: 12px; margin-top: 4px; }
+    button { width: 100%; margin-top: 20px; padding: 14px; background: #0d9488; color: #fff; border: none; border-radius: 12px; font-weight: 600; font-size: 15px; }
+    .link { display: block; text-align: center; margin-top: 16px; color: #0d9488; font-size: 14px; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="logo">🏛️</div>
+  <h1>Регистрация</h1>
+  <p class="sub">Конференции.РФ</p>
+  <div class="card">
+    <label>Логин</label><input placeholder="latin123" />
+    <label>Пароль</label><input type="password" placeholder="Минимум 8 символов" />
+    <label>ФИО</label><input placeholder="Иванов Иван Иванович" />
+    <label>Телефон</label><input placeholder="+7(999)-123-45-67" />
+    <label>E-mail</label><input type="email" placeholder="example@mail.ru" />
+    <button>Зарегистрироваться</button>
+    <a class="link" href="login.html">Уже зарегистрированы? Войти</a>
+  </div>
+</body>
+</html>

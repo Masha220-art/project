@@ -1,0 +1,8 @@
+{
+  "watch": ["."],
+  "ext": "js,json",
+  "ignore": ["node_modules"],
+  "delay": 1500,
+  "signal": "SIGTERM",
+  "exec": "node server.js"
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=390, initial-scale=1" />
+  <title>Оформление заявки — Конференции.РФ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; max-width: 390px; margin: 0 auto; background: #f8fafc; min-height: 844px; padding: 16px; }
+    h1 { font-size: 20px; margin-bottom: 16px; }
+    .card { background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+    select, input { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 12px; font-size: 15px; }
+    button { width: 100%; margin-top: 24px; padding: 14px; background: #0d9488; color: #fff; border: none; border-radius: 12px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>🏛️ Оформить заявку</h1>
+  <div class="card">
+    <label>Помещение</label>
+    <select><option>Аудитория</option><option>Коворкинг</option><option>Кинозал</option></select>
+    <label>Дата начала конференции</label>
+    <input placeholder="ДД.ММ.ГГГГ" />
+    <label>Способ оплаты</label>
+    <select><option>Банковская карта</option><option>Банковский перевод</option><option>Наличные</option></select>
+    <button>Отправить на согласование</button>
+  </div>
+</body>
+</html>
